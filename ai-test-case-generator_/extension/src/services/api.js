@@ -10,8 +10,8 @@ export async function generateTestCases(requirement) {
       signal: AbortSignal.timeout(60000),
     });
   } catch (err) {
-    if (err.name === 'AbortError') throw new Error('Request timed out. The AI is taking too long — try a shorter requirement.');
-    throw new Error('Cannot reach backend. Make sure it is running on http://localhost:3001');
+    if (err.name === 'AbortError') throw new Error('Request timed out.');
+    throw new Error('Cannot reach backend.');
   }
 
   let data;
