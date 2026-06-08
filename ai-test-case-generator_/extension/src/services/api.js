@@ -1,4 +1,4 @@
-const API_BASE = 'http://localhost:3001/api';
+const API_BASE = 'https://ai-test-case-generator-production.up.railway.app/api';
 
 export async function generateTestCases(requirement) {
   let response;
